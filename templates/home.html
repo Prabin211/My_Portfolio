@@ -1,0 +1,112 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block content %}
+
+<section class="hero">
+
+    <div class="hero-container">
+
+        <!-- LEFT SIDE -->
+
+        <div class="hero-left">
+
+            <p class="welcome-text">
+                Welcome To My Portfolio 👋
+            </p>
+
+            <h1>
+                Hi, I'm
+            </h1>
+
+            <h2>
+                Prabin Dewan
+            </h2>
+
+            <h3>
+                <span class="typing"></span>
+            </h3>
+
+            <p class="hero-description">
+                AI-focused Software Engineer passionate about
+                Machine Learning, Backend Development,
+                NLP, Intelligent Systems and building
+                real-world AI applications.
+            </p>
+
+            <div class="hero-buttons">
+
+                <a href="{% url 'about' %}" class="btn">
+                    About Me
+                </a>
+
+                <a href="{% url 'projects' %}" class="btn">
+                    Projects
+                </a>
+
+                <a href="{% static 'resume/Resume_Prabin_dewan.pdf' %}"
+                    download
+                    target="_blank"
+                    class="btn resume-btn">                 
+
+                    Download Resume
+
+                </a>
+
+            </div>
+
+            <div class="social-links">
+
+                <a href="https://github.com/Prabin211" target="_blank">
+                    GitHub
+                </a>
+
+                <a href="https://linkedin.com/in/prabin-dewan" target="_blank">
+                    LinkedIn
+                </a>
+
+            </div>
+
+        </div>
+
+        <!-- RIGHT SIDE -->
+
+        <div class="hero-right">
+
+            <div class="image-circle">
+
+                <img src="{% static '/Profile.png' %}">
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- Typed.js -->
+
+<script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+
+<script>
+
+    var typed = new Typed(".typing", {
+
+        strings: [
+            "Exploring AI & Machine Learning",
+            "Building Intelligent Systems",
+            "Backend Developer",
+            "NLP & Deep Learning Enthusiast",
+            "Future AI Engineer"
+        ],
+
+        typeSpeed: 60,
+        backSpeed: 40,
+        loop: true
+
+    });
+
+</script>
+
+{% endblock %}
