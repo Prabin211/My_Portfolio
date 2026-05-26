@@ -25,7 +25,7 @@ SECRET_KEY = 'django-insecure-+kt2(bajzk3(y!g#^vt=e0y80(i&fp*jhi)5zk6ez%b_1(6l0-
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = ['*']
 
 
 # Application definition
@@ -121,3 +121,4 @@ STATICFILES_DIRS = [
     BASE_DIR / "static",
 ]
 
+STATIC_ROOT = BASE_DIR / 'staticfiles'
